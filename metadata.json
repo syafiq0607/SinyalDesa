@@ -1,0 +1,6 @@
+{
+  "name": "SinyalDesa — Internet Murah Sampai Pelosok",
+  "description": "Layanan internet rumah yang murah, mudah dipasang, dan menjangkau daerah terpencil di seluruh Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
